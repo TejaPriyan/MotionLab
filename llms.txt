@@ -1,0 +1,15 @@
+# MotionLab
+
+> Interactive kinetic typography and physics laboratory by Teja Priyan featuring procedural Web Audio synthesis, particle destruction, and 60 FPS replay export.
+
+## Live URLs
+- [MotionLab Studio](https://motionlab1.vercel.app/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/MotionLab)
+
+## Highlights
+- Real-time canvas physics for kinetic typography and generative particle bursts
+- Procedural Web Audio sound effects synchronized with motion collisions
+- 60 FPS timeline replay and visual capture
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
